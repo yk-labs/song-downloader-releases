@@ -20,6 +20,15 @@ Always the newest version. One file, no install. Older versions and what changed
 To update, close the app, download the new `SongDownloader.exe` and put it in place of the old one
 (wherever you saved it). History and settings are kept.
 
+### Windows blocks the app?
+
+The app is not code-signed, so Windows can warn about it or, on some PCs, block it.
+
+- **"Windows protected your PC" (SmartScreen):** click **More info > Run anyway**.
+- **The file will not open at all (Smart App Control):** this Windows setting blocks unsigned apps. Open
+  **Windows Security > App & browser control > Smart App Control settings** and choose **Off**.
+  Note: once turned off, it cannot be turned on again without reinstalling Windows.
+
 ## Usage note and disclaimer
 
 - For personal family use only. Only download content you have the right to download (your own uploads, free or Creative Commons content, or content the rights holder allows to be downloaded). Respect copyright and the terms of service of the sites you use.
