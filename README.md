@@ -5,9 +5,9 @@ Videos as MP4 and whole playlists work too. This repo has only the releases (the
 
 ## Download
 
-### [⬇ Download SongDownloader.exe](https://github.com/ykrantz-labs/song-downloader-releases/releases/latest/download/SongDownloader.exe)
+### [⬇ Download SongDownloader.exe](https://github.com/yk-labs/song-downloader-releases/releases/latest/download/SongDownloader.exe)
 
-Always the newest version. One file, no install. Older versions and what changed: [Releases](https://github.com/ykrantz-labs/song-downloader-releases/releases).
+Always the newest version. One file, no install. Older versions and what changed: [Releases](https://github.com/yk-labs/song-downloader-releases/releases).
 
 ## How to use
 
