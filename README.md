@@ -1,4 +1,4 @@
-<p align="center"><a href="#english">English below</a></p>
+<a id="hebrew" href="#english"><img align="left" src="images/english.svg" width="72" alt="English below"></a>
 
 <h1 align="center" dir="rtl">🎵 מוריד השירים</h1>
 
@@ -9,10 +9,6 @@
 </p>
 
 <div dir="rtl">
-
-<p align="center"><b>💻 עובד רק במחשב עם Windows.</b><br>לא עובד בטלפון, בטאבלט או ב-Mac.</p>
-
-<p align="center">🛡️ בלי וירוסים, בלי פרסומות ובלי הרשמה.<br>רץ על המחשב שלכם ולא אוסף עליכם מידע.</p>
 
 <details>
 <summary>הכפתור לא עובד?</summary>
@@ -27,7 +23,11 @@
 
 </details>
 
-<p align="center">מדביקים קישור או כותבים שם של שיר, ומקבלים קובץ MP3. חינם.</p>
+<p><b>💻 עובד רק במחשב עם Windows.</b><br>(לא עובד בטלפון, בטאבלט או ב-Mac)</p>
+
+<p>🛡️ בלי וירוסים, בלי פרסומות ובלי הרשמה.<br>(רץ על המחשב שלכם ולא אוסף עליכם מידע)</p>
+
+<h3 align="center">🎵 מדביקים קישור או כותבים שם של שיר, ומקבלים קובץ MP3. חינם!</h3>
 
 <p align="center"><img src="images/app-he.png" width="800" alt="כך נראית האפליקציה"></p>
 
@@ -77,17 +77,15 @@
 
 ---
 
-<h1 align="center" id="english">🎵 SongDownloader</h1>
+<a id="english" href="#hebrew"><img align="left" src="images/hebrew.svg" width="72" alt="עברית"></a>
+
+<h1 align="center">🎵 SongDownloader</h1>
 
 <h3 align="center">Click here to download: 👇</h3>
 
 <p align="center">
   <a href="https://github.com/yk-labs/song-downloader-releases/releases/latest/download/SongDownloader.exe"><img src="images/download-en.svg" width="220" alt="Download"></a>
 </p>
-
-<p align="center"><b>💻 Works only on a Windows PC.</b><br>It does not work on a phone, tablet or Mac.</p>
-
-<p align="center">🛡️ No viruses, no ads, no sign-up.<br>It runs on your PC and collects no data about you.</p>
 
 <details>
 <summary>The button doesn't work?</summary>
@@ -102,7 +100,11 @@ Click this link, or copy it into your browser's address bar and press Enter:
 
 </details>
 
-<p align="center">Paste a link or type a song name, and get an MP3. Free.</p>
+<p><b>💻 Works only on a Windows PC.</b><br>(not on a phone, tablet or Mac)</p>
+
+<p>🛡️ No viruses, no ads, no sign-up.<br>(runs on your PC and collects no data about you)</p>
+
+<h3 align="center">🎵 Paste a link or type a song name, and get an MP3. Free!</h3>
 
 <p align="center"><img src="images/app-en.png" width="800" alt="What the app looks like"></p>
 
