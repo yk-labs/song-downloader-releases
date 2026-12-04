@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="240" viewBox="0 0 780 240" role="img" aria-label="In the blue window, click More info, then Run anyway" font-family="Segoe UI, Arial, sans-serif">
+  <rect width="780" height="240" rx="10" fill="#f6f8fa"/>
+  <text x="195" y="24" font-size="18" font-weight="700" fill="#1a7f37" text-anchor="middle">First click here</text>
+  <rect x="10" y="38" width="370" height="192" rx="6" fill="#0b5cad"/>
+  <g fill="#fff"><text x="30" y="76" font-size="21">Windows warning</text><text x="30" y="108" font-size="15">The app is not recognized</text><text x="30" y="148" font-size="17" text-decoration="underline">More info</text></g>
+  <g fill="none" stroke="#ffd33d" stroke-width="4"><rect x="20" y="124" width="122" height="36" rx="12"/></g>
+  <text x="585" y="24" font-size="18" font-weight="700" fill="#1a7f37" text-anchor="middle">Then click here</text>
+  <rect x="400" y="38" width="370" height="192" rx="6" fill="#0b5cad"/>
+  <g fill="#fff"><text x="420" y="76" font-size="21">Windows warning</text><text x="420" y="108" font-size="15">The app is not recognized</text><rect x="620" y="176" width="130" height="36" fill="#fff" fill-opacity=".15" stroke="#fff"/><text x="685" y="200" font-size="16" text-anchor="middle">Run anyway</text></g>
+  <g fill="none" stroke="#ffd33d" stroke-width="4"><rect x="612" y="168" width="146" height="52" rx="12"/></g>
+</svg>
